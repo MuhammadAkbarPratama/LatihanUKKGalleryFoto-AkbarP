@@ -20,7 +20,7 @@ class Foto extends Model
         return $this->belongsTo(Album::class, 'AlbumID', 'AlbumID');
     }
 
-    // Pastikan menunjuk ke Model LikeFoto yang benar
+   
     public function likes() {
         return $this->hasMany(LikeFoto::class, 'FotoID', 'FotoID');
     }

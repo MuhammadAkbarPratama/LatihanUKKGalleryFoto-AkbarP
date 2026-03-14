@@ -19,7 +19,7 @@ class InteraksiController extends Controller
             'FotoID' => $id,
             'UserID' => Auth::id(),
             'IsiKomentar' => $request->IsiKomentar,
-            'TanggalKomentar' => now(), // Mengisi kolom TanggalKomentar secara manual
+            'TanggalKomentar' => now(), 
         ]);
 
         return redirect()->back()->with('success', 'Komentar terkirim.');

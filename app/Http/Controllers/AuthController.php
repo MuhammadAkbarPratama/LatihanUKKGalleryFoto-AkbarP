@@ -9,17 +9,13 @@ use Illuminate\Support\Facades\Hash;
 
 class AuthController extends Controller
 {
-    /**
-     * Menampilkan halaman login
-     */
+   
     public function showLogin()
     {
         return view('auth.login');
     }
 
-    /**
-     * Proses Login
-     */
+    
     public function login(Request $request)
     {
         $credentials = $request->validate([
@@ -30,7 +26,7 @@ class AuthController extends Controller
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
 
-            // LOGIKA PEMISAH ROLE
+           
             if (Auth::user()->role === 'admin') {
                 return redirect()->intended('/admin/dashboard')
                                  ->with('success', 'Selamat Datang Admin!');
@@ -45,17 +41,13 @@ class AuthController extends Controller
         ])->onlyInput('username');
     }
 
-    /**
-     * Menampilkan halaman register (Khusus User)
-     */
+    
     public function showRegister()
     {
         return view('auth.register');
     }
 
-    /**
-     * Proses Register (Otomatis role 'user')
-     */
+    
     public function register(Request $request)
     {
         $request->validate([
@@ -72,15 +64,13 @@ class AuthController extends Controller
             'email'        => $request->email,
             'nama_lengkap' => $request->nama_lengkap,
             'alamat'       => $request->alamat,
-            'role'         => 'user', // Default pendaftar adalah user
+            'role'         => 'user', 
         ]);
 
         return redirect()->route('login')->with('success', 'Registrasi berhasil, silakan login!');
     }
 
-    /**
-     * Proses Logout
-     */
+    
     public function logout(Request $request)
     {
         Auth::logout();

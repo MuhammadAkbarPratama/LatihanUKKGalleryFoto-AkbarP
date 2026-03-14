@@ -9,6 +9,7 @@
         backdrop-filter: blur(10px);
         border: 1px solid rgba(197, 160, 89, 0.3);
         box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+        border-radius: 0; 
     }
 
     .form-control {
@@ -41,6 +42,7 @@
         letter-spacing: 3px;
         font-weight: 700;
         transition: 0.4s;
+        border-radius: 0;
     }
 
     .btn-login:hover {
@@ -54,33 +56,39 @@
         <div class="auth-card p-5 animate__animated animate__fadeInDown">
             
             <div class="text-center mb-5">
-                <h2 class="display-6" style="color: var(--luxury-emerald); letter-spacing: -2px;">Sign In</h2>
-                <div class="gold-line" style="width: 30px;"></div>
-                <p class="text-muted small">Welcome back to the elite circle</p>
+                <h2 class="display-6" style="color: var(--luxury-emerald); letter-spacing: -2px; font-family: 'Playfair Display', serif;">Akses Masuk</h2>
+                <div class="gold-line mx-auto" style="width: 40px; height: 2px; background: var(--accent-gold); margin-top: 10px;"></div>
+                <p class="text-muted small mt-3">Selamat datang kembali di lingkaran eksklusif kami</p>
             </div>
 
             <form action="{{ route('login') }}" method="POST">
                 @csrf
                 <div class="mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
-                    <label class="login-label d-block mb-1">Username</label>
-                    <input type="text" name="username" class="form-control" placeholder="Enter your identity" required>
+                    <label class="login-label d-block mb-1">Nama Pengguna</label>
+                    <input type="text" name="username" class="form-control" placeholder="Masukkan identitas Anda" required autofocus>
+                    @error('username')
+                        <span class="text-danger small">{{ $message }}</span>
+                    @enderror
                 </div>
 
                 <div class="mb-5 animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
-                    <label class="login-label d-block mb-1">Secret Key</label>
+                    <label class="login-label d-block mb-1">Kunci Rahasia</label>
                     <input type="password" name="password" class="form-control" placeholder="••••••••" required>
+                    @error('password')
+                        <span class="text-danger small">{{ $message }}</span>
+                    @enderror
                 </div>
                 
                 <div class="animate__animated animate__fadeInUp" style="animation-delay: 0.6s;">
                     <button type="submit" class="btn btn-login w-100 py-3 mb-4">
-                        ACCESS GALLERY
+                        BUKA GALERI
                     </button>
                 </div>
             </form>
 
             <div class="text-center animate__animated animate__fadeIn" style="animation-delay: 0.8s;">
-                <p class="small text-muted mb-0">Don't have an invite?</p>
-                <a href="{{ route('register') }}" class="fw-bold text-decoration-none" style="color: var(--accent-gold); font-size: 0.8rem; letter-spacing: 1px;">REQUEST ACCESS</a>
+                <p class="small text-muted mb-0">Belum memiliki undangan?</p>
+                <a href="{{ route('register') }}" class="fw-bold text-decoration-none" style="color: var(--accent-gold); font-size: 0.8rem; letter-spacing: 1px;">AJUKAN AKSES</a>
             </div>
         </div>
     </div>

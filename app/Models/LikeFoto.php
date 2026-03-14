@@ -9,10 +9,10 @@ class LikeFoto extends Model
 {
     use HasFactory;
 
-    protected $table = 'like_fotos'; // Nama tabel di database
+    protected $table = 'like_fotos'; 
     protected $primaryKey = 'LikeID';
     
-    // Karena di migrasi kamu ada $table->timestamps()
+  
     public $timestamps = true; 
 
     protected $fillable = [
@@ -21,13 +21,13 @@ class LikeFoto extends Model
         'TanggalLike'
     ];
 
-    // Relasi ke User
+   
     public function user()
     {
         return $this->belongsTo(User::class, 'UserID');
     }
 
-    // Relasi ke Foto
+  
     public function foto()
     {
         return $this->belongsTo(Foto::class, 'FotoID');

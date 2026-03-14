@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
 {
     Schema::table('fotos', function (Blueprint $table) {
-        // Mengizinkan AlbumID menjadi kosong
+        
         $table->unsignedBigInteger('AlbumID')->nullable()->change();
     });
 }

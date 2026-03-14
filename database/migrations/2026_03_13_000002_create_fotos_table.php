@@ -19,13 +19,10 @@ return new class extends Migration
         $table->date('TanggalUnggah');
         $table->string('LokasiFile', 255);
 
-        // Ubah di sini: tambahkan nullable() agar user bisa upload tanpa album
         $table->unsignedBigInteger('AlbumID')->nullable();
         $table->unsignedBigInteger('UserID');
 
-        // Setup Relasi
-        // Perhatikan: onDelete('set null') bisa jadi alternatif jika Anda ingin foto tetap ada saat album dihapus,
-        // tapi jika ingin tetap ikut terhapus, 'cascade' sudah benar.
+        
         $table->foreign('AlbumID')->references('AlbumID')->on('albums')->onDelete('cascade');
         $table->foreign('UserID')->references('UserID')->on('users')->onDelete('cascade');
 

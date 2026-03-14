@@ -17,7 +17,7 @@
 
                     <div class="mb-4">
                         <label class="small fw-bold text-uppercase opacity-50">Judul</label>
-                        <input type="text" name="JudulFoto" class="form-control rounded-0" placeholder="e.g. Morning Mist" required>
+                        <input type="text" name="JudulFoto" class="form-control rounded-0" placeholder="Judul Foto" required>
                     </div>
 
                     <div class="mb-4">

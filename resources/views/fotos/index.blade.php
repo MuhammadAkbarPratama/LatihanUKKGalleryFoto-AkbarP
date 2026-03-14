@@ -8,11 +8,11 @@
     .photo-img { width: 100%; height: 450px; object-fit: cover; transition: 0.5s; }
     .photo-card:hover .photo-img { transform: scale(1.02); }
     
-    /* Overlay minimalis untuk judul saja */
+   
     .photo-overlay { position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(0,0,0,0.7)); opacity: 0; transition: 0.4s; }
     .photo-card:hover .photo-overlay { opacity: 1; }
 
-    /* Area Interaksi Bawah */
+    
     .interaction-bar { padding-top: 15px; border-top: 1px solid #eee; margin-top: 15px; }
     .action-btn { background: none; border: none; font-size: 1.4rem; transition: 0.2s; display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--luxury-emerald); padding: 0; }
     .action-btn:hover { transform: scale(1.1); }
@@ -23,9 +23,9 @@
 
 <div class="container pb-5">
     <div class="mb-5 mt-4 text-center">
-        <h1 class="gallery-title">Koleksi Agung</h1>
+        <h1 class="gallery-title">Koleksi Foto</h1>
         <div style="width: 100px; height: 3px; background: var(--accent-gold); margin: 10px auto;"></div>
-        <p class="text-muted text-uppercase letter-spacing-2">Lensa kejujuran alam yang terabadikan</p>
+        <p class="text-muted text-uppercase letter-spacing-2">Segala momen yang akan dikenang suatu saat nanti</p>
     </div>
 
     <div class="row g-4">
