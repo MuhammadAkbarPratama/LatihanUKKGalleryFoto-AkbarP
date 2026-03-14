@@ -1,59 +1,103 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+**Halaman Welcome**
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<img width="1365" height="605" alt="Image" src="https://github.com/user-attachments/assets/bb4a981a-1e51-4e16-a923-1107001b0dff" />
 
-## About Laravel
+**Halaman Login**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<img width="1365" height="605" alt="Image" src="https://github.com/user-attachments/assets/357edc8b-73a0-4bcc-ba5e-2f85fe30e6d8" />
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Halaman Register
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<img width="1365" height="602" alt="Image" src="https://github.com/user-attachments/assets/29350fd7-033c-4e69-b7e9-93e0a46a7d96" />
 
-## Learning Laravel
+**Halaman dashboard sebagai ADMIN**
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+<img width="1365" height="604" alt="Image" src="https://github.com/user-attachments/assets/8c73c4da-3c93-4f6f-9013-e062773c9398" />
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**ADMIN menambah foto baru**
 
-## Laravel Sponsors
+<img width="1365" height="605" alt="Image" src="https://github.com/user-attachments/assets/46d060f4-446a-4002-b057-20ba61b30b54" />
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+<img width="1365" height="604" alt="Image" src="https://github.com/user-attachments/assets/2faaa104-7330-4408-8697-9d43ac5c0784" />
 
-### Premium Partners
+<img width="1365" height="605" alt="Image" src="https://github.com/user-attachments/assets/63232c00-a03e-49ec-b7ac-01f9f5928fb1" />
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+**ADMIN dan USER bisa menambah folder baru**
 
-## Contributing
+<img width="1365" height="601" alt="Image" src="https://github.com/user-attachments/assets/219acd47-cf5f-43e8-9c63-a86f822ca5dc" />
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+<img width="1363" height="603" alt="Image" src="https://github.com/user-attachments/assets/d8b4ca2d-4757-4365-aa8f-9712da87743e" />
 
-## Code of Conduct
+**List data yang sudah masuk dan view Foto yang di tambahkan**
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+<img width="1365" height="604" alt="Image" src="https://github.com/user-attachments/assets/d7167271-b957-4bff-a7cf-0ded609bb7f9" />
 
-## Security Vulnerabilities
+<img width="1365" height="606" alt="Image" src="https://github.com/user-attachments/assets/3cd410d4-8c49-4ae6-8949-d2b0788bdc2c" />
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+<img width="1365" height="605" alt="Image" src="https://github.com/user-attachments/assets/bb2287e7-049a-471c-9dc5-e4c1e67b2bd8" />
 
-## License
+**Hapus dan Edit**
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<img width="1365" height="606" alt="Image" src="https://github.com/user-attachments/assets/5867823d-efd6-428a-8807-a8a4d3491988" />
+
+<img width="1365" height="602" alt="Image" src="https://github.com/user-attachments/assets/a9e7e766-ad2b-4f78-b191-cac8990f4392" />
+
+**Regis USER**
+
+<img width="1365" height="602" alt="Image" src="https://github.com/user-attachments/assets/f38853dc-028d-48a4-9839-5a5890bc45c9" />
+
+**Tambah dan hapus foto**
+
+<img width="1365" height="602" alt="Image" src="https://github.com/user-attachments/assets/2950fc7c-a19b-4999-a242-090eefd7f991" />
+
+<img width="1365" height="602" alt="Image" src="https://github.com/user-attachments/assets/40566b53-e1ca-4b4f-8069-7ed6a0926a50" />
+
+
+🌲 Luxury Gallery - Web Galeri Foto Alam
+Halo! Ini adalah projek Luxury Gallery, sebuah website galeri foto yang dibuat khusus untuk menyimpan dan memamerkan keindahan alam. Website ini punya tampilan yang elegan dengan tema warna Luxury Emerald (Hijau Tua) dan Gold (Emas).
+
+Projek ini dibuat untuk memenuhi tugas UKK (Uji Kompetensi Keahlian) jurusan RPL.
+
+🚀 Fitur Utama
+Website ini nggak cuma buat pajangan, tapi udah punya fungsi lengkap:
+
+Login & Register Anggota: Biar aman, cuma yang punya akun yang bisa upload karya.
+
+Manajemen Foto: Bisa upload foto, ngedit judul/deskripsi, sampai hapus foto kalau nggak jadi dipajang.
+
+Sistem Album: Foto bisa dikelompokkan biar rapi (misal: Album Pegunungan, Album Pantai).
+
+Interaksi: User lain bisa kasih Like dan Komentar di foto yang kita upload.
+
+Panel Admin: Ada halaman khusus admin buat ngatur konten dan blokir pengguna kalau ada yang bandel.
+
+🛠️ Dibuat Pakai Apa?
+pake teknologi yang umum dipake di industri sekarang:
+
+Framework: Laravel (PHP)
+
+Tampilan: Bootstrap 5 + Animate.css (biar ada animasi halusnya)
+
+Database: MySQL/MariaDB
+
+Font: Playfair Display & Plus Jakarta Sans (biar kelihatan mewah)
+
+📦 Cara Install di Lokal
+Kalau mau coba jalanin di laptop sendiri:
+
+Clone repo ini: git clone https://github.com/MuhammadAkbarPratama/LatihanUKKGalleryFoto-AkbarP.git
+
+Masuk ke folder projek: cd LatihanUKKGalleryFoto-AkbarP
+
+Install library PHP: composer install
+
+Copy file .env.example jadi .env terus setting database-mu.
+
+Generate key: php artisan key:generate
+
+Migrate database: php artisan migrate
+
+Jalanin server: php artisan serve
+
+Dibuat oleh: [Muhammad Akbar Pratama]
+Semangat pejuang UKK! ✊
